@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 101｜Nine-Cell Memory Notebook: breaks one photo into nine small memories drawn on a loose, hidden 3×3 grid — the subject, a detail, something carried, a plant, food, a way of travelling, a pose or a mood symbol, each a naive hand-drawn doodle with wobbly, uneven, open outlines, coloured pencil and crayon fill that leaves paper grain, slightly offset icons with plenty of space, a low-saturation retro candy palette (sage, mint, crayon blue, cobalt, cream yellow, dusty pink, strawberry, a little coral red) on warm off-white textured paper, a few red hand-drawn annotations such as circles, arrows, hearts and stars, a short handwritten title on top and a tiny caption below. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-101 or asks for a 3×3 doodle icon grid, journal page, memory list or hand-drawn collection sheet from a photo.",
-  "short_description": "九宫记忆簿：把一张照片拆成九个手绘小涂鸦，排成像手帐页的松散九宫格",
+  "short_description": "九宫格小物·蜡笔涂鸦·一页手帐：把一张照片拆成九个手绘小涂鸦，排成像手帐页的松散九宫格",
   "zh-CN": {
-    "name": "九宫记忆簿",
+    "name": "九宫格小物·蜡笔涂鸦·一页手帐",
+    "old_name": "九宫记忆簿",
+    "open": "一张照片拆成九件小东西，用蜡笔涂在米白的粗纹纸上，再拿红笔随手圈点几下，就是一页私人手帐。",
+    "points": [
+      {
+        "title": "糊掉的照片也能拆出九样",
+        "text": "有张树林是晃着拍的，树都甩成了弧线。它干脆把这股晃劲画成一枚蓝绿色的漩涡，自己占一格，再配上树、飞鸟和相机，凑满九格。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "红笔只点几下",
+        "text": "脚印旁边一个红箭头，草丛和树叶边上各一颗小红心，标题底下再划两道，邻里公园那张的红都这么小。整页偏绿，有了它们，读起来像有人边逛边记。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "格子要有，但别摆正。提示词里写的是「松散网格」：格线淡得像铅笔底稿，每样东西的大小、角度都稍微偏一点。格子管秩序，偏的那一点管人味儿。",
+    "trick_prompt": "把主题拆成 9 个稚拙的手绘小物，放进极淡铅笔线的 3×3 松散网格，大小和角度略有偏差；蜡笔填色露出纸纹，点缀少量红色手绘箭头和小圈。",
+    "when": "细节多、舍不得只留一样的照片：一次旅行、一顿野餐、逛了半天的市集。",
     "tagline": "把一张照片拆成九个值得记住的小涂鸦，排成一页私人手帐。",
     "look": "照片被拆成九个小单元：主体本身、某个局部、随身物件、植物、食物、交通工具、姿态或情绪符号，都来自同一张照片。九个涂鸦落在一个看不太出的松散九宫格里，位置、大小和角度略有错开，留白很多。每个涂鸦线条抖动、粗细不均、不完全闭合，用彩铅和蜡笔涂色，看得到纸纹和白色颗粒。颜色是低饱和的复古糖果色，鼠尾草绿、蜡笔蓝为主，黄粉点缀，铺在米白粗纹纸上，再加几个红色的圈、箭头、爱心或星星当批注。顶部有一行手写小标题，底部有一句很小的手写说明。",
     "traits": ["3×3 松散网格", "稚拙涂鸦", "蜡笔彩铅颗粒", "复古糖果色", "红色批注", "私人手帐"],

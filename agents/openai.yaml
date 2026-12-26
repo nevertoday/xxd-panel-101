@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-101"
-  short_description: "九宫记忆簿：把一张照片拆成九个手绘小涂鸦，排成像手帐页的松散九宫格"
+  short_description: "九宫格小物·蜡笔涂鸦·一页手帐：把一张照片拆成九个手绘小涂鸦，排成像手帐页的松散九宫格"
   default_prompt: "Use $xxd-panel-101 to turn my photo into Nine-Cell Memory Notebook artwork."
 
 policy:
