@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 101｜Nine-Cell Memory Notebook: breaks one photo into nine small memories drawn on a loose, hidden 3×3 grid — the subject, a detail, something carried, a plant, food, a way of travelling, a pose or a mood symbol, each a naive hand-drawn doodle with wobbly, uneven, open outlines, coloured pencil and crayon fill that leaves paper grain, slightly offset icons with plenty of space, a low-saturation retro candy palette (sage, mint, crayon blue, cobalt, cream yellow, dusty pink, strawberry, a little coral red) on warm off-white textured paper, a few red hand-drawn annotations such as circles, arrows, hearts and stars, a short handwritten title on top and a tiny caption below. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-101 or asks for a 3×3 doodle icon grid, journal page, memory list or hand-drawn collection sheet from a photo.",
+  "skill_description": "XXD Panel 101｜Nine Little Icons · Crayon Doodles · Journal Page: breaks one photo into nine small memories drawn on a loose, hidden 3×3 grid — the subject, a detail, something carried, a plant, food, a way of travelling, a pose or a mood symbol, each a naive hand-drawn doodle with wobbly, uneven, open outlines, coloured pencil and crayon fill that leaves paper grain, slightly offset icons with plenty of space, a low-saturation retro candy palette (sage, mint, crayon blue, cobalt, cream yellow, dusty pink, strawberry, a little coral red) on warm off-white textured paper, a few red hand-drawn annotations such as circles, arrows, hearts and stars, a short handwritten title on top and a tiny caption below. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-101 or asks for a 3×3 doodle icon grid, journal page, memory list or hand-drawn collection sheet from a photo.",
   "short_description": "九宫格小物·蜡笔涂鸦·一页手帐：把一张照片拆成九个手绘小涂鸦，排成像手帐页的松散九宫格",
   "zh-CN": {
     "name": "九宫格小物·蜡笔涂鸦·一页手帐",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Nine-Cell Memory Notebook",
+    "name": "Nine Little Icons · Crayon Doodles · Journal Page",
+    "old_name": "Nine-Cell Memory Notebook",
+    "open": "One photo becomes nine little keepsakes. Draw them in dry crayon on warm, off-white textured paper, then add a few quick red marks for a page from a personal journal.",
+    "points": [
+      {
+        "title": "A blurred photo, nine things to keep",
+        "text": "In the forest picture, a shaky camera has swept the trees into arcs. The artwork turns that motion into a blue-green swirl in one cell, then adds trees, a bird and a camera among the other doodles to fill all nine.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Just a few red marks",
+        "text": "In the neighbourhood park picture, there's a red arrow by the footprints, a little red heart by the grass and another by the leaves, then two strokes beneath the title. The page is mostly green; those small red touches make it feel like someone's jotting things down as they wander.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Keep the grid, but let it wander a little. The prompt calls for a “loose grid”: lines as faint as a pencil underdrawing, with each item just a little off in size or angle. The grid gives the page order; those small shifts give it a human touch.",
+    "trick_prompt": "Break the theme into 9 small, childlike hand-drawn objects and place them in a loose 3×3 grid with very faint pencil lines. Vary their sizes and angles slightly; use dry crayon fills that show the paper grain, with a few small hand-drawn red arrows and circles.",
+    "when": "For photos with too many details to choose just one: a trip, a picnic, or an afternoon wandering around a market.",
     "tagline": "Breaks one photo into nine small doodled memories laid out like a personal journal page.",
     "look": "The photo is broken into nine small pieces, all from the same picture: the subject, a detail, something carried, a plant, food, a way of travelling, a pose or a mood symbol. The nine doodles sit on a loose, barely visible 3×3 grid, slightly shifted in place, size and angle, with plenty of space around them. Each has wobbly, uneven, not-quite-closed lines and coloured-pencil and crayon fill that shows paper grain and white specks. The palette is a low-saturation retro candy set, mainly sage green and crayon blue with yellow and pink touches, on warm off-white textured paper, plus a few red circles, arrows, hearts or stars as notes. A short handwritten title sits on top and a tiny handwritten caption at the bottom.",
     "traits": ["Loose 3×3 grid", "Naive doodles", "Crayon and pencil grain", "Retro candy colours", "Red annotations", "Personal journal"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "九つの記憶ノート",
-    "tagline": "一枚の写真を九つの小さな落書きに分け、自分だけの手帳のページに並べます。",
+    "name": "9つのモチーフ・クレヨンの落書き・手帳の1ページ",
+    "old_name": "九つの記憶ノート",
+    "open": "1枚の写真から9つのモチーフを描き起こし、生成り色のざらっとした紙にクレヨンで描きます。赤いペンで少しだけ丸や点を足せば、自分だけの手帳の1ページです。",
+    "points": [
+      {
+        "title": "ぶれた森の写真を9つのモチーフに",
+        "text": "森の写真はぶれていて、木々が弧を描くように流れています。その揺れを青緑の渦巻きで表し、1マスを使っています。木や鳥、カメラも並べて、3×3の9マスにまとめています。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "赤はほんの少し",
+        "text": "公園のページでは、足あとの右上の矢印、草むらと葉っぱのそばの小さなハート、タイトル下の2本の線にだけ赤を使っています。ページ全体は緑が中心ですが、赤が少し入ることで、歩きながら誰かが書き留めたように読めます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "マス目は残しつつ、きっちり揃えないのがコツです。プロンプトには「ゆるいグリッド」とあります。線は鉛筆の下描きのように薄くし、小物の大きさや角度も少しずつずらします。グリッドがまとまりを作り、わずかなずれが手描きらしさを生みます。",
+    "trick_prompt": "テーマを素朴な手描きの小物9つに分け、ごく薄い鉛筆線の3×3のゆるいグリッドに配置する。大きさと角度にわずかなずれをつける。クレヨンで色を塗り、紙の目を見せる。赤い手描きの矢印と小さな丸を少量添える。",
+    "when": "細部が多くて、ひとつだけに絞りたくない写真に。旅やピクニック、半日歩いて回った市場の記録に向いています。",
+    "tagline": "1枚の写真を、覚えておきたい小さな落書き9つに分け、自分だけの手帳の1ページに並べます。",
     "look": "写真は九つの小さな単位に分けられます。主役、どこかの部分、持ち物、植物、食べ物、乗り物、ポーズ、気分の記号など、すべて同じ写真から生まれたものです。九つの落書きはほとんど見えないゆるい 3×3 のグリッドに置かれ、位置や大きさ、角度が少しずつずれ、余白はたっぷり。どれも線が揺れて太さが不揃いで閉じきらず、色鉛筆とクレヨンで塗られて紙目や白い粒が見えます。色は彩度を抑えたレトロなキャンディカラーで、セージグリーンとクレヨンブルーが中心、黄色とピンクを差し、生成りの粗い紙にのせます。赤い丸や矢印、ハート、星が注記として少しだけ入ります。上には短い手書きのタイトル、下にはごく小さな手書きの一言が添えられます。",
-    "traits": ["ゆるい 3×3 グリッド", "素朴な落書き", "クレヨンと色鉛筆の粒子", "レトロなキャンディカラー", "赤い書き込み", "自分だけの手帳"],
+    "traits": ["ゆるい3×3グリッド", "素朴な落書き", "クレヨンと色鉛筆の粒感", "レトロなキャンディカラー", "赤い書き込み", "自分だけの手帳"],
     "good": [
       "細部が豊かで、ひとつずつ書き留めたくなる生活写真：旅先の朝ごはん、ピクニック、机の一角",
       "持ち物のある人物写真：リュック、カメラ、帽子、コーヒーがそれぞれ一マスになります",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "아홉 칸 기억 노트",
-    "tagline": "사진 한 장을 아홉 개의 작은 낙서로 나눠 나만의 다이어리 한 페이지처럼 배치합니다.",
+    "name": "아홉 칸 속 소품 · 크레용 낙서 · 다이어리 한 쪽",
+    "old_name": "아홉 칸 기억 노트",
+    "open": "사진 한 장을 작은 소품 아홉 개로 나눠요. 미색의 결이 도드라진 종이에 크레용으로 그리고, 빨간 펜으로 몇 군데를 툭툭 표시하면 나만의 다이어리 한 페이지가 돼요.",
+    "points": [
+      {
+        "title": "흔들린 사진도 아홉 소품으로",
+        "text": "숲 사진이 흔들려 나무들이 호처럼 휘어 보였어요. 그 흔들림을 푸른빛과 초록빛이 섞인 소용돌이 하나로 그려 한 칸에 넣고, 나무와 날아가는 새, 카메라를 더해 아홉 칸을 채웠어요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "빨간 펜은 몇 번만",
+        "text": "발자국 옆에는 빨간 화살표 하나, 풀숲과 잎사귀 옆에는 작은 빨간 하트가 하나씩 있고, 제목 밑에는 빨간 선을 두 번 그었어요. 동네 공원 그림에서 빨간색은 이렇게 조금만 보여요. 페이지 전체가 초록빛인데, 빨간 표시가 있어 누군가 걸으며 적어 둔 것처럼 읽혀요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "칸은 두되 반듯하게 맞추진 마세요. 프롬프트에는 '느슨한 격자'라고 적혀 있어요. 칸을 나누는 선은 연필 밑그림처럼 아주 옅고, 각 그림의 크기와 각도도 조금씩 달라요. 그리드는 질서를 잡아 주고, 살짝 어긋난 모양은 사람 손길을 느끼게 해요.",
+    "trick_prompt": "주제를 약간 서툰 느낌의 손그림 소품 9개로 나누고, 아주 옅은 연필선으로 된 3×3 느슨한 그리드에 배치해 주세요. 크기와 각도는 조금씩 어긋나게 하고, 크레용 색칠에는 종이 결이 드러나게 해 주세요. 빨간 손그림 화살표와 작은 동그라미를 몇 개만 더해 주세요.",
+    "when": "자세한 부분이 많아 하나만 남기기 아쉬운 사진에 잘 맞아요. 여행 한 번, 피크닉 한 끼, 반나절 둘러본 시장 같은 장면이요.",
+    "tagline": "사진 한 장에서 기억에 남을 작은 낙서 아홉 개를 뽑아 개인 다이어리 한 페이지처럼 펼쳐 놓아요.",
     "look": "사진은 아홉 개의 작은 단위로 나뉩니다. 주인공, 어느 한 부분, 소지품, 식물, 음식, 탈것, 자세, 감정 기호처럼 모두 같은 사진에서 나온 것입니다. 아홉 개의 낙서는 거의 보이지 않는 느슨한 3×3 격자에 놓이고, 위치, 크기, 각도가 조금씩 어긋나며 여백이 넉넉합니다. 낙서마다 선이 흔들리고 굵기가 고르지 않으며 끝까지 닫히지 않고, 색연필과 크레용으로 칠해 종이 결과 흰 입자가 보입니다. 색은 채도를 낮춘 레트로 캔디 컬러로 세이지 그린과 크레용 블루가 중심이고 노랑과 분홍을 곁들이며, 미색의 거친 종이 위에 놓입니다. 빨간 동그라미, 화살표, 하트, 별이 메모처럼 몇 개 들어갑니다. 위에는 짧은 손글씨 제목, 아래에는 아주 작은 손글씨 한 줄이 있습니다.",
-    "traits": ["느슨한 3×3 격자", "서툰 낙서", "크레용·색연필 입자", "레트로 캔디 컬러", "빨간 메모 표시", "나만의 다이어리"],
+    "traits": ["느슨한 3×3 그리드", "서툰 손그림 낙서", "크레용과 색연필의 거친 질감", "레트로 캔디 컬러", "빨간 손글씨 표시", "개인 다이어리"],
     "good": [
       "세부가 풍부해 하나씩 적어 두고 싶은 생활 사진: 여행지의 아침밥, 소풍, 책상 한쪽",
       "소지품이 있는 인물 사진: 배낭, 카메라, 모자, 커피가 각각 한 칸이 됩니다",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دفتر ذكريات من تسع خانات",
-    "tagline": "يقسّم صورة واحدة إلى تسع ذكريات صغيرة مرسومة بخربشات، مرتبة كصفحة من مذكرات شخصية.",
+    "name": "تسعة أشياء صغيرة · خربشة بالألوان الشمعية · صفحة مفكرة",
+    "old_name": "دفتر ذكريات من تسع خانات",
+    "open": "تتحول صورة واحدة إلى تسعة أشياء صغيرة مرسومة بالألوان الشمعية على ورق عاجي خشن، ثم يضيف القلم الأحمر بضع دوائر وعلامات عفوية، فتبدو الصفحة كأنها من مفكرة خاصة.",
+    "points": [
+      {
+        "title": "حتى الصورة المهزوزة تخبئ تسعة أشياء",
+        "text": "في صورة الغابة تبدو الأشجار كأنها اندفعت في أقواس بسبب اهتزاز الكاميرا. حُوّل هذا الاهتزاز إلى دوامة زرقاء مخضرة تشغل خانة وحدها، ثم أضيفت شجرة وطائر وكاميرا لاكتمال الخانات التسع.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "لمسات قليلة بالقلم الأحمر",
+        "text": "في صورة حديقة الحي، يظهر سهم أحمر قرب آثار الأقدام، وقلب صغير بجوار العشب وآخر قرب الأوراق، وتحت العنوان خطان. الصفحة يغلب عليها الأخضر، وتجعل هذه العلامات الصغيرة الصفحة تبدو كملاحظات شخص يتجول ويدوّن.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "أبقِ الشبكة، لكن لا تجعلها مستقيمة تماماً. اكتب في الموجّه «شبكة غير محكمة»: خطوط الخانات خافتة كأنها تخطيط بالقلم الرصاص، مع تفاوت طفيف في حجم كل غرض وميله. الشبكة تحفظ النظام، والانحراف الصغير يمنح الصفحة طابعاً إنسانياً.",
+    "trick_prompt": "حوّل الموضوع إلى 9 أشياء صغيرة مرسومة يدوياً ببساطة طفولية، وضعها داخل شبكة 3×3 غير محكمة بخطوط قلم رصاص شديدة الخفوت، مع اختلاف طفيف في الأحجام والزوايا؛ لوّنها بالألوان الشمعية مع إبقاء نسيج الورق ظاهراً، وأضف قليلاً من الأسهم الحمراء المرسومة يدوياً والدوائر الصغيرة.",
+    "when": "للصور كثيرة التفاصيل التي يصعب اختيار شيء واحد منها: رحلة، أو نزهة، أو جولة طويلة في سوق.",
+    "tagline": "تحوّل صورة واحدة إلى تسعة خربشات صغيرة تستحق التذكّر، مرتبة على صفحة من مفكرة شخصية.",
     "look": "تُقسَّم الصورة إلى تسع قطع صغيرة كلها من المشهد نفسه: العنصر ذاته، تفصيل منه، شيء يحمله، نبتة، طعام، وسيلة تنقل، وضعية أو رمز لمزاج. تستقر الخربشات التسع على شبكة 3×3 مرتخية بالكاد تُرى، مُزاحة قليلاً في مكانها وحجمها وزاويتها، مع فراغ وافر حولها. لكل منها خطوط مرتجفة متفاوتة السماكة غير مغلقة تماماً، وتلوين بأقلام ملونة وطباشير شمعي يُظهر حبيبات الورق ونقاطاً بيضاء. الألوان حلوى رجعية قليلة التشبع، يغلب عليها الأخضر المريمي والأزرق الشمعي مع لمسات صفراء ووردية، على ورق خشن أبيض مائل إلى الكريمي، مع بضع دوائر وأسهم وقلوب ونجوم حمراء كتعليقات. في الأعلى عنوان قصير بخط اليد، وفي الأسفل تعليق صغير جداً بخط اليد.",
-    "traits": ["شبكة 3×3 مرتخية", "خربشات ساذجة", "حبيبات الطباشير والأقلام", "ألوان حلوى رجعية", "تعليقات حمراء", "مذكرات شخصية"],
+    "traits": ["شبكة 3×3 غير منتظمة", "خربشات بسيطة طفولية", "ملمس حبيبي من الألوان الشمعية وأقلام التلوين الخشبية", "ألوان حلوى بطابع قديم", "ملاحظات حمراء", "مفكرة شخصية"],
     "good": [
       "صور يومية غنية بالتفاصيل تستحق التدوين قطعة قطعة: فطور في رحلة، نزهة، ركن من مكتب",
       "صور أشخاص مع أغراضهم: حقيبة الظهر والكاميرا والقبعة والقهوة تأخذ كل منها خانة",

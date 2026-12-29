@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 101｜Nine-Cell Memory Notebook
+# XXD Panel 101｜Nine Little Icons · Crayon Doodles · Journal Page
 
 **Breaks one photo into nine small doodled memories laid out like a personal journal page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+One photo becomes nine little keepsakes. Draw them in dry crayon on warm, off-white textured paper, then add a few quick red marks for a page from a personal journal.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A blurred photo, nine things to keep"><br><strong>A blurred photo, nine things to keep</strong><br>In the forest picture, a shaky camera has swept the trees into arcs. The artwork turns that motion into a blue-green swirl in one cell, then adds trees, a bird and a camera among the other doodles to fill all nine.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Just a few red marks"><br><strong>Just a few red marks</strong><br>In the neighbourhood park picture, there's a red arrow by the footprints, a little red heart by the grass and another by the leaves, then two strokes beneath the title. The page is mostly green; those small red touches make it feel like someone's jotting things down as they wander.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep the grid, but let it wander a little. The prompt calls for a “loose grid”: lines as faint as a pencil underdrawing, with each item just a little off in size or angle. The grid gives the page order; those small shifts give it a human touch.
+
+Copy this line:
+
+> Break the theme into 9 small, childlike hand-drawn objects and place them in a loose 3×3 grid with very faint pencil lines. Vary their sizes and angles slightly; use dry crayon fills that show the paper grain, with a few small hand-drawn red arrows and circles.
+
+**When to use it:** For photos with too many details to choose just one: a trip, a picnic, or an afternoon wandering around a market.
+
+**Formerly:** Nine-Cell Memory Notebook<br>**Keywords:** Loose 3×3 grid · Naive doodles · Crayon and pencil grain · Retro candy colours · Red annotations · Personal journal
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 101 prompt.
 
-- **What it looks like:** The photo is broken into nine small pieces, all from the same picture: the subject, a detail, something carried, a plant, food, a way of travelling, a pose or a mood symbol. The nine doodles sit on a loose, barely visible 3×3 grid, slightly shifted in place, size and angle, with plenty of space around them. Each has wobbly, uneven, not-quite-closed lines and coloured-pencil and crayon fill that shows paper grain and white specks. The palette is a low-saturation retro candy set, mainly sage green and crayon blue with yellow and pink touches, on warm off-white textured paper, plus a few red circles, arrows, hearts or stars as notes. A short handwritten title sits on top and a tiny handwritten caption at the bottom.
-- **Keywords:** Loose 3×3 grid · Naive doodles · Crayon and pencil grain · Retro candy colours · Red annotations · Personal journal
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
